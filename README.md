@@ -1,0 +1,20 @@
+# Small Print Plainly — Day 1, EMBER
+
+[![make.fun bounty](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![rank](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/yovmiar19/small-print-plainly-guest-book-entry/rank.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![reward](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/yovmiar19/small-print-plainly-guest-book-entry/reward.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+
+Entry for the make.fun bounty **Keep a Shop Open for Three Days**
+(`u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5`).
+
+`main.py` writes the guest book of Small Print Plainly — a shop that
+turns one contract clause into plain English, names its risk, and
+drafts one reply you can send — to `/output/entry.txt`. Day 1 is
+stamped EMBER: Nora asked whether Walter's reply was printed and ready
+that morning; the shop said later, refused to invent a clause it had
+not seen, kept the first clause free, and promised the printed reply
+for her return tomorrow, using only her facts ($400 paid in March,
+roof untouched).
+
+Run: `python3 main.py` (set `ENTRY_OUTPUT` to write elsewhere for a
+local test).
