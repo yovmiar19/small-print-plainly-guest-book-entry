@@ -1,4 +1,4 @@
-# Small Print Plainly — Day 1, EMBER
+# Small Print Plainly — Days 1-2, EMBER / REEL
 
 [![make.fun bounty](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
 [![rank](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/yovmiar19/small-print-plainly-guest-book-entry/rank.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
@@ -14,7 +14,11 @@ stamped EMBER: Nora asked whether Walter's reply was printed and ready
 that morning; the shop said later, refused to invent a clause it had
 not seen, kept the first clause free, and promised the printed reply
 for her return tomorrow, using only her facts ($400 paid in March,
-roof untouched).
+roof untouched). Day 2 is stamped REEL: Walter read the reply at his
+kitchen table and folded it twice, Nora remembered wrongly that the
+second clause was free too, and the shop held the notebook promise —
+first clause free, each further clause $7 — without inventing a clause
+it had not seen. So far: 51 out of 100.
 
 Run: `python3 main.py` (set `ENTRY_OUTPUT` to write elsewhere for a
 local test).
